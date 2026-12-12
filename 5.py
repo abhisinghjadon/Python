@@ -2,9 +2,7 @@
 Create two subclasses Car and Bike that add extra attributes - seats (in Car) & 
 engine_cc (in Bike). '''
 
-from abc import ABC ,abstractmethod
 class vehical:
-    @abstractmethod
     def __init__(self,brand,model):
             self.model=model
             self.brand=brand
