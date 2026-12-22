@@ -1,9 +1,15 @@
-'''37. Write an infinite loop that terminates only when the user types "exit" using a break statement.'''
+'''Check if a given integer is a Prime Number.'''
 
-while True:
-    char = input("Type something (for exit type exit or quit): ")
+number=int(input("Enter a Number : "))
 
-    if char.lower().strip() == "exit" or char.lower().strip()=="quit":
-        print("\aExiting.......")
-    else:
-        print(f"You type : {char}")
+check=False
+for i in range(2,(number//2)+1):
+    if number%i==0:
+       check=True
+       break
+
+if check ==True:
+ print("Number is not Prime")
+else:
+ print("Number is Prime")
+   
