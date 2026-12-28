@@ -14,3 +14,7 @@ def calc(a, b, /, *, op):
 
 print(calc(10, 5, op="add"))
 print(calc(10, 5, op="mul"))
+
+
+# calc(a=10, b=5, op="add")   # TypeError: positional-only
+# calc(10, 5, "add")          # TypeError: keyword-onl
