@@ -1,0 +1,4 @@
+This is a Temporary file for Program 125
+It is used bu 125.py
+we can directly generate by Python
+But this file is create by Programmer 
