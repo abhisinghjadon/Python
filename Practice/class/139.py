@@ -26,5 +26,5 @@ d=D()
 print(f"I am object of Class {d.show()}")
 
 
-print(D.__mro__) #return a tupple 
+print(D.__mro__) #return a tuple 
 print(D.mro()) #return a list 
