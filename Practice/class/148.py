@@ -8,7 +8,7 @@ class Filemanager:
         return self
 
     def __exit__(self, exc_type, exc_val, exc_tb):
-        print("Closing Resourece")
+        print("Closing Resource")
 
 with Filemanager("data.txt") as fm:
     print("Working with", fm.name)
